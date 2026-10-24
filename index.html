@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MARIO-2 — Full HD Platformer</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="wrap">
+    <div id="stage">
+      <canvas id="game" width="1920" height="1080"></canvas>
+      <div id="bar">
+        <button id="fsBtn" title="Toggle fullscreen (F)">⛶ Fullscreen (F)</button>
+        <button id="muteBtn" title="Toggle sound (M)">🔊 Sound: On (M)</button>
+        <span id="hint1">←/→ or A/D — move &nbsp;·&nbsp; SPACE / W / ↑ — jump (hold = higher) &nbsp;·&nbsp; SHIFT or X — run &nbsp;·&nbsp; P — pause &nbsp;·&nbsp; M — sound</span>
+      </div>
+    </div>
+  </div>
+  <script src="js/audio.js"></script>
+  <script src="js/levels.js"></script>
+  <script src="js/entities.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/input.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
